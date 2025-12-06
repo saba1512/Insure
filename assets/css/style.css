@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    font-family: "Karla", sans-serif;
+}
+
+
+.btn{
+    padding: 8px 17px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background-color: transparent;
+    border: 2px solid hsl(256, 26%, 20%);
+    cursor: pointer;
+}
+
+
+header{
+    max-width: 90%;
+    margin: auto;
+    padding: 2rem 0;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.navbar{
+    display: none;
+}
+
+
+.burger{
+    display: grid;
+    gap: 5px;
+    
+    border: 2px solid black;
+    padding: 10px 7px;
+}
+
+.burger__item{
+    width: 25px;
+    height: 2.5px;
+    background-color: black;
+}
+
+
+/* ------------------------------------------ */
+/* ------------------ HERO ------------------ */
+/* ------------------------------------------ */
+main{
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+.hero{
+    width: 100%;
+    background-color: hsl(256, 26%, 20%);
+    color: hsl(0, 0%, 98%);
+    
+}
+
+.hero__img{
+    width: 100%;
+}
+
+
+.hero__text{
+    padding: 3rem 0 5rem;
+    max-width: 90%;
+    margin: auto;
+
+    text-align: center;
+    position: relative;
+}
+
+
+.hero__text::before{
+    content: "";
+    background: url(../img/bg-pattern-intro-left-mobile.svg) no-repeat;
+
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    z-index: 11;
+    top: -5px;
+    left: -6%;
+}
+
+.hero__text::after{
+    content: "";
+    background: url(../img/bg-pattern-intro-right-mobile.svg) no-repeat;
+
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    z-index: 11;
+    bottom: -250px;
+    right: calc(-180px - 5%);
+}
+
+
+
+.hero__text h1{
+    font-family: "DM Serif Display", serif;
+    font-size: 44px;
+    font-weight: 400;
+    position: relative;
+    z-index: 111;
+}
+.hero__text p{
+    margin-top: 1rem;
+    line-height: 25px;
+    opacity: 0.9;
+}
+
+.btn__hero{
+    margin-top: 2rem;
+    color: hsl(0, 0%, 98%);
+    border: 2px solid hsl(0, 0%, 98%);
+    font-size: 14px;
+}
+
+
+
+
+/* ------------------------------------------ */
+/* ------------------ CARDS ------------------ */
+/* ------------------------------------------ */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+    margin: 5rem 0;
+}
+
+.cards_line{
+    width: 100px;
+    height: 1px;
+    background-color: rgb(45, 38, 64);
+    border: none;
+    margin: 2rem auto 1px;
+}
+
+.cards h2{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 3rem;
+    font-family: "DM Serif Display", serif;
+    color: #3b3b3b;
+    font-weight: 400;
+}
+
+.card{
+    background-color: hsl(0, 0%, 98%);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.card img{
+    margin-bottom: 1rem;
+}
+
+.card h2{
+    font-size: 20px;
+    margin-bottom: 1rem;
+}
+
+.card p{
+    line-height: 20px;
+    opacity: 0.8;
+    max-width: 280px;
+    margin: auto;
+}
+
+
+/* ------------------------------------------ */
+/* ------------------ hardest_part ----------------- */
+/* ------------------------------------------ */
+
+
+.hardest_part{
+    background-color: #2d2640ff;
+    max-width: 90%;
+    margin: auto;
+    padding: 4rem 2rem;
+    position: relative;
+    background-image: url(../img/bg-pattern-how-we-work-mobile.svg);
+    background-repeat: no-repeat;
+    background-position: right top;
+}
+
+.hardest_part__container{
+    text-align: center;
+}
+
+.hardest_part__container h2{
+    font-family: "DM Serif Display", serif;
+    font-size: 40px;
+    color: hsl(0, 0%, 98%);
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
+
+.btn__hardest_part{
+    color: hsl(0, 0%, 100%);
+    border: 1.5px solid hsl(0, 0%, 100%);
+    font-size: 14px;
+}
+
+
+/* -------------------footer ------------------- */
+
+
+footer{
+    background-image: url(../img/bg-pattern-footer-mobile.svg);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-color: #fafafa;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: "Karla", sans-serif;
+    margin-top: 7rem;
+}
+
+.footer_container{
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.socials_container{
+    display: flex;
+    gap: 15px;
+}
+
+.footer_line{
+    width: 90%;
+    height: 1px;
+    background-color: #9797975d;
+    border: none;
+    margin: 2rem auto 1px;
+}
+
+.links_container{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.links_container ul{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.links_container a{
+    color: hsl(0, 0%, 0%);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.gray{
+    margin-bottom: 1rem;
+}
+
+.gray a{
+    color: #aaaaaa;
+}
